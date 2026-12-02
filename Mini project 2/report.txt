@@ -1,0 +1,64 @@
+===== TEXT FILE ANALYZER REPORT =====
+Generated On : 2026-12-02 15:47:55
+Source File  : sample.txt
+
+--- File Statistics ---
+Lines      : 6
+Words      : 47
+Characters : 370
+
+--- Unique Words (39) ---
+a, also, analysis, and, at, automation, can, clean, code, coordinator, data, development, easy, email, feedback, file, for, handling, is, language, maintain, makes, mini, often, or, programming, project, projects, python, reach, read, students, support, the, to, use, versatile, web, you
+
+--- Top 5 Most Frequent Words ---
+and : 3
+for : 3
+python : 3
+easy : 2
+is : 2
+
+--- Full Word Frequency ---
+a : 1
+also : 1
+analysis : 1
+and : 3
+at : 1
+automation : 1
+can : 1
+clean : 1
+code : 1
+coordinator : 1
+data : 1
+development : 1
+easy : 2
+email : 1
+feedback : 1
+file : 1
+for : 3
+handling : 1
+is : 2
+language : 1
+maintain : 1
+makes : 1
+mini : 1
+often : 1
+or : 1
+programming : 1
+project : 1
+projects : 1
+python : 3
+reach : 1
+read : 1
+students : 1
+support : 1
+the : 1
+to : 1
+use : 1
+versatile : 1
+web : 1
+you : 1
+
+--- Extracted Email IDs (3) ---
+support@campuslab.org
+admin@pythontools.net
+faculty.lead@university.edu

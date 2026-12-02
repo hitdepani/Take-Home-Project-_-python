@@ -1,0 +1,6 @@
+Python is a versatile programming language. Python makes file handling and data analysis easy.
+
+Students often use Python for mini projects, automation, and web development. Clean code is easy to read and maintain.
+
+For project support, email support@campuslab.org or admin@pythontools.net.
+You can also reach the coordinator at faculty.lead@university.edu for feedback.
