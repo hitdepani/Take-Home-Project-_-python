@@ -1,0 +1,54 @@
+Section,Metric,Value
+Toss Analysis,Matches with a winner,1089
+Toss Analysis,Toss winner won,587
+Toss Analysis,Toss winner lost,502
+Toss Analysis,Toss winner win %,53.90%
+
+Team Performance
+Team,Played (Decided),Won,No Result,Win %
+Gujarat Titans,41,29,0,70.73
+Rising Pune Supergiant,30,19,0,63.33
+Mumbai Indians,247,143,1,57.89
+Lucknow Super Giants,36,20,0,55.56
+Royal Challengers Bengaluru,244,131,3,53.69
+Deccan Chargers,83,41,0,49.40
+Rajasthan Royals,225,111,1,49.33
+Delhi Capitals,260,127,1,48.85
+Kolkata Knight Riders,251,120,1,47.81
+Chennai Super Kings,226,107,1,47.35
+Sunrisers Hyderabad,196,91,2,46.43
+Punjab Kings,265,122,2,46.04
+Pune Warriors India,40,16,0,40.00
+Gujarat Lions,18,7,0,38.89
+Kochi Tuskers Kerala,16,5,0,31.25
+
+Top 10 Player of the Match Winners
+Rank,Player,Awards
+1,AB de Villiers,60
+2,KA Pollard,46
+3,MS Dhoni,44
+4,RG Sharma,42
+5,V Kohli,42
+6,CH Gayle,40
+7,DA Warner,40
+8,AD Russell,39
+9,SR Watson,36
+10,RA Jadeja,35
+
+Venue Analysis
+Venue,Matches with Winner,Won Batting First,Bat First %,Won Fielding First,Field First %
+Wankhede Stadium,131,58,44.27,73,55.73
+Eden Gardens,127,63,49.61,64,50.39
+Arun Jaitley Stadium,115,52,45.22,63,54.78
+M Chinnaswamy Stadium,110,43,39.09,67,60.91
+MA Chidambaram Stadium,110,71,64.55,39,35.45
+Rajiv Gandhi International Stadium,106,45,42.45,61,57.55
+Sawai Mansingh Stadium,88,44,50.00,44,50.00
+"PCA IS Bindra Stadium, Mohali",84,33,39.29,51,60.71
+"Zayed Cricket Stadium, Abu Dhabi",38,16,42.11,22,57.89
+Maharashtra Cricket Association Stadium,37,19,51.35,18,48.65
+Narendra Modi Stadium,37,11,29.73,26,70.27
+Dr DY Patil Sports Academy,33,9,27.27,24,72.73
+Sharjah Cricket Stadium,27,12,44.44,15,55.56
+Dubai International Cricket Stadium,24,15,62.50,9,37.50
+Brabourne Stadium,22,12,54.55,10,45.45
